@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Created on Fri Feb 10 14:02:17 2023
+
+@author: s1930614
+"""
+Checkpoint1 folder contains:
+    kawasaki.py
+    glauber.py
+    animation.py
+    
+glauber.py contains code to perform the Monte Carlo move with Glauber dynamics
+Produces plots of average energy against temperature, magnetisation against temperature, specific heat (with errors) against temperature and susceptibility against temperature
+Writes values to text files
+
+kawasaki.py contains code to perform the Monte Carlo move with Glauber dynamics
+Produces plots of average energy against temperature and specific heat (with errors) against temperature
+Writes values to text files
+
+
+animation.py contains code that animates the glauber or kawasaki dynamics
+Run from command line with python3 animation.py Glauber/Kawasaki(0/1) Temperature Lattice Size Sweeps
